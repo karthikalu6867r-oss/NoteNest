@@ -6,15 +6,15 @@ require("dotenv").config();
 const app = express();
 
 const corsOptions = {
-  origin: "https://notenest-1-kgyb.onrender.com",
+  origin: true, //"https://notenest-1-kgyb.onrender.com",
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"],
   credentials: true
 };
 
 app.use(cors(corsOptions));
-app.options(/.*/, cors(corsOptions));
-app.use(express.json());
+//app.options(/.*/, cors(corsOptions));
+app.use(express.json());  
 app.use("/api/auth", require("./routes/auth"));
 
 app.get("/", (req, res) => {

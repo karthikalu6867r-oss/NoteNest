@@ -22,7 +22,7 @@ export default function Login() {
 
     try {
       const response = await axios.post(
-        "https://notenest-hjz.onrender.com/api/auth/login",
+        "https://notenest-api-new.onrender.com/api/auth/login",
         { email, password }
       );
 

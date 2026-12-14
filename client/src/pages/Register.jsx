@@ -20,7 +20,7 @@ export default function Register() {
 
     try {
       const response = await axios.post(
-        "https://notenest-hjz.onrender.com/api/auth/register",
+        "https://notenest-api-new.onrender.com/api/auth/register",
         { name, email, password }
       );
 
